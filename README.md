@@ -13,7 +13,7 @@
 
 ## About
 
-I started in API engineering and have since moved toward developer tooling and testing. I build small tools, write tests for them, and keep notes when something breaks. Right now I'm focused on software testing, test automation and reliability.
+I build software, test how it behaves, and investigate why things work or break. My current focus is software testing, automation and reliability, alongside an ongoing interest in developer tooling and emerging AI technologies.
 
 ---
 
