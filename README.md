@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F7F7F7&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+MaveRick+👋;Apigee+Developer;API+Security+Enthusiast" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/typing.svg">
+    <img src="assets/typing-light.svg" alt="MaveRick, Apigee Developer, API Security Enthusiast" width="500">
+  </picture>
 </div>
 
 <div align="center">
@@ -22,8 +25,8 @@ _All implementations live inside the **[Apigee-Lab](https://github.com/SunnyJaya
 ### 🛡️ **1. Weather Shield Gateway (Enterprise Security Layer)**
 A secure, optimized gateway for handling weather API traffic.  
 * Added **JWT authentication** and **Spike Arrest** to protect routes.  
-* Reduced backend load with **Response Caching** and smart pre-fetching.  
-* Implemented tiered **Monetization Quotas** (Silver/Gold) for controlled usage.  
+* Reduced backend load with response caching (600-second global cache).  
+* Enforced a Silver-tier monthly quota (5,000 requests/month).  
 
 **Technologies:** `Apigee X` `JWT` `Caching Policies` `Spike Arrest` `FaultRules`
 
@@ -33,17 +36,16 @@ A secure, optimized gateway for handling weather API traffic.
 A mock banking API built to demonstrate clean identity and access management.  
 * Implemented **Client Credentials Flow** for machine-to-machine security.  
 * Designed **Conditional Proxy Flows** separating public and protected routes.  
-* Set up **Products, Developers, Apps** to enforce granular scopes and limits.  
+* Implemented OAuth 2.0 Client Credentials with conditional public/protected flows.  
 
-**Technologies:** `Apigee X` `OAuth 2.0` `Client Credentials` `Conditional Flows` `API Products`
+**Technologies:** `Apigee X` `OAuth 2.0` `Client Credentials` `Conditional Flows`
 
 ---
 
 ### 🛒 **3. Retail Mesh Orchestrator (Microservices Aggregation)**
 A composition layer for consolidating multiple backend responses into a single payload.  
-* Used parallel **Service Callouts** to reduce round-trips.  
-* Applied **JavaScript transformations** for JSON/XML normalization.  
-* Added fault-tolerant routing for stability during backend failures.  
+* Used a Service Callout to fetch inventory data.  
+* Applied a JavaScript policy to merge JSON responses.  
 
 **Technologies:** `Apigee X` `JavaScript Policy` `Service Callout` `JSON Mashup` `API Composition`
 
@@ -55,14 +57,14 @@ A continuous delivery setup for API proxies.
 * Integrated `apigeelint` to catch structural and policy errors before merge.  
 * Added artifact staging for controlled deployments.  
 
-**Technologies:** `GitHub Actions` `Node.js` `Apigeelint` `Bash` `CI/CD`
+**Technologies:** `GitHub Actions` `Apigeelint` `Bash` `CI/CD`
 
 ---
 
 ### 🔐 **5. Security Governance (Shared Flows)**
 A centralized security module for global policy enforcement.  
 * Built reusable **Shared Flows** to standardize logic across proxies.  
-* Enforced **Spike Arrests** and **Security Headers** globally via `FlowCallout`.  
+* Enforced a shared Spike Arrest (100pm) via FlowCallout; security headers are set by a separate AssignMessage in the Weather Shield proxy.  
 * Decoupled governance rules from individual proxy logic.  
 
 **Technologies:** `Apigee X` `Shared Flows` `FlowCallout` `Traffic Management`
@@ -75,7 +77,7 @@ A centralized security module for global policy enforcement.
 A structured technical notebook.  
 * **Concepts:** OAuth, JWT, reverse proxies, governance.  
 * **Bug Log:** Real-world debugging notes from experiments.  
-* **Snippets:** Reusable templates for policies and TargetEndpoints.
+* **Notes:** concept notes and troubleshooting write-ups.
 
 ### 🌐 **[Live Portfolio](https://sunnyjayaraju.github.io)**
 Clean, semantic HTML portfolio deployed via GitHub Pages.
@@ -83,15 +85,14 @@ Clean, semantic HTML portfolio deployed via GitHub Pages.
 ---
 
 ## 🧰 Skills & Tools
-**Apigee | OAuth2 | JWT | CI/CD | GitHub Actions | Postman | Linux | JavaScript**
+**Apigee | OAuth2 | JWT | CI/CD | GitHub Actions | JavaScript**
 
 <div align="left">
   <img src="https://img.shields.io/badge/Apigee-Developer-EA4335?style=flat-square&logo=googlecloud&logoColor=white" />
   <img src="https://img.shields.io/badge/Security-OAuth2_%26_JWT-blue?style=flat-square&logo=security&logoColor=white" />
   <img src="https://img.shields.io/badge/DevOps-GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-Testing-FF6C37?style=flat-square&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 </div>
 
 ---
